@@ -1,0 +1,27 @@
+# TSUAI
+**What should the next coding agent know, and how can we tell if it is still true?** · [Русский](README.ru.md)
+
+We use Minecraft projects to test how developers and AI agents work together. This repository collects short, reusable procedures and experiments. No model subscription, game install or agent framework is required.
+
+## Try it in a minute
+
+From a checkout with Python 3.11+:
+
+```sh
+python3 tools/coverage_map.py experiments/drift/map.json experiments/drift/changed.txt
+python3 -m unittest discover -s tests
+```
+
+You should see one instruction to revisit and one uncovered path. Can you spot the false positive? [Work through the experiment](experiments/drift/README.md) before reading the answer.
+
+## Choose a skill
+
+| When | Procedure | Output |
+| --- | --- | --- |
+| Code changed under an instruction | [Weekly sync](skills/weekly-sync/SKILL.md) | Reviewed range, evidence and blind spots |
+| You want to share a workflow | [Skill publication](skills/skill-publication/SKILL.md) | Public candidate or explicit hold |
+| Someone else must pick up the task | [Task wrap-up](skills/task-wrap-up/SKILL.md) | Tested handoff and a short context prompt |
+
+Read a SKILL.md directly or point your assistant at that file. Check its assumptions before giving it tools. These instructions grant no permissions.
+
+[How skills evolve](workflows/lifecycle.md) · [A real pack build](case-studies/frontier.md) · [Contribute](CONTRIBUTING.md) · [Licenses](LICENSE)
