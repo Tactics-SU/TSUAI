@@ -24,4 +24,4 @@ You should see one instruction to revisit and one uncovered path. Can you spot t
 
 Read a SKILL.md directly or point your assistant at that file. Check its assumptions before giving it tools. These instructions grant no permissions.
 
-[How skills evolve](workflows/lifecycle.md) · [A real pack build](case-studies/frontier.md) · [Contribute](CONTRIBUTING.md) · [Licenses](LICENSE)
+[TSU Intercom for Pi and Codex agents (RU)](workflows/AGENTS-RU.md) · [How skills evolve](workflows/lifecycle.md) · [A real pack build](case-studies/frontier.md) · [Contribute](CONTRIBUTING.md) · [Licenses](LICENSE)

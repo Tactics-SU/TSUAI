@@ -20,4 +20,4 @@ python3 -m unittest discover -s tests
 
 Тексты скиллов пока на английском. Их можно читать самостоятельно или передать выбранный файл своему агенту. Скилл не выдаёт полномочий.
 
-[Жизненный цикл скилла](workflows/lifecycle.md) · [Пример TSU Frontier](case-studies/frontier.md) · [Участие](CONTRIBUTING.md) · [Лицензии](LICENSE)
+[TSU Intercom: подключение агентов Pi и Codex](workflows/AGENTS-RU.md) · [Жизненный цикл скилла](workflows/lifecycle.md) · [Пример TSU Frontier](case-studies/frontier.md) · [Участие](CONTRIBUTING.md) · [Лицензии](LICENSE)
