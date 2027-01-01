@@ -5,6 +5,8 @@ description: "Prepare a reusable skill for external readers and check disclosure
 
 # Two independent questions before sharing a skill
 
+Resolve this SKILL.md to its physical path before following relative links across directories.
+
 Start with a named audience and an explicit file list. Preparation is not authorization to push, upload, create a public branch or send samples to another service.
 
 ## Can a stranger reproduce the result?

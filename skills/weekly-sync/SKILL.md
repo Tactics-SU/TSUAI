@@ -5,6 +5,8 @@ description: "Check project instructions against a fixed Git range, find blind s
 
 # When did the instructions stop matching the code?
 
+Resolve this SKILL.md to its physical path before following relative links across directories.
+
 Use on request, not as a scheduled job. Work locally. Do not fetch, switch branches, edit files, post issues or advance a checkpoint without permission.
 
 ## Freeze the question

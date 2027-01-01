@@ -22,6 +22,6 @@ You should see one instruction to revisit and one uncovered path. Can you spot t
 | You want to share a workflow | [Skill publication](skills/skill-publication/SKILL.md) | Public candidate or explicit hold |
 | Someone else must pick up the task | [Task wrap-up](skills/task-wrap-up/SKILL.md) | Tested handoff and a short context prompt |
 
-Read a SKILL.md directly or point your assistant at that file. Check its assumptions before giving it tools. These instructions grant no permissions.
+[Connect this checkout to Pi and Codex](workflows/skills.md) without copying files, or read a SKILL.md directly. Check its assumptions before giving it tools. These instructions grant no permissions.
 
 [TSU Intercom for Pi and Codex agents (RU)](workflows/AGENTS-RU.md) · [How skills evolve](workflows/lifecycle.md) · [A real pack build](case-studies/frontier.md) · [Contribute](CONTRIBUTING.md) · [Licenses](LICENSE)

@@ -5,6 +5,8 @@ description: "Prepare a verifiable handoff or context reset without losing local
 
 # Hand off a task without replaying the conversation
 
+Resolve this SKILL.md to its physical path before following relative links across directories.
+
 Ask who takes over and what they can access. A summary is not a request to commit, clean up, publish or restart work.
 
 1. State the goal, accepted decisions and non-goals. Keep proposals separate. Identify the repository, branch and exact revision. Record uncommitted changes separately; never claim a clean clone contains them.

@@ -18,6 +18,6 @@ python3 -m unittest discover -s tests
 - [Подготовка к публикации](skills/skill-publication/SKILL.md) — отделить универсальный опыт от частных данных.
 - [Завершение задачи](skills/task-wrap-up/SKILL.md) — передать следующей сессии проверяемое состояние вместо переписки.
 
-Тексты скиллов пока на английском. Их можно читать самостоятельно или передать выбранный файл своему агенту. Скилл не выдаёт полномочий.
+[Подключение к Pi и Codex из Git без копирования](workflows/skills.ru.md). Тексты скиллов пока на английском. Их можно читать и без агента. Скилл не выдаёт полномочий.
 
 [TSU Intercom: подключение агентов Pi и Codex](workflows/AGENTS-RU.md) · [Жизненный цикл скилла](workflows/lifecycle.md) · [Пример TSU Frontier](case-studies/frontier.md) · [Участие](CONTRIBUTING.md) · [Лицензии](LICENSE)
