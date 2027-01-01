@@ -1,9 +1,12 @@
 # Task handoff
 - Goal / decisions / exclusions:
+- Stage / parent task status / approval still needed:
 - Repository / branch / revision / local-only changes:
+- Built / tested / published / deployed (evidence for each claim):
 - Verified result and reproduction:
 - Not checked / known failures:
 - Active work, ownership and status check:
 - Durable outputs and release conditions:
+- Retained inputs and why / cleanup status (if separately verified):
 - First action and stop condition:
 - Short restart prompt:

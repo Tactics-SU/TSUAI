@@ -33,11 +33,13 @@ Start a fresh session in each directory. In Pi use `/skill:` completion. In Code
 
 | Working directory | Expected TSU entries, each once |
 | --- | --- |
-| Unrelated directory | `weekly-sync`, `skill-publication`, `task-wrap-up` |
+| Unrelated directory | `weekly-sync`, `skill-publication`, `task-wrap-up`, `task-vkk`, `task-pvkk`, `collaborative-development` |
 | Inside TSUMods | Shared skills plus `publish-mod`, not `frontier-pack` |
 | Inside TSUFrontier | Shared skills plus `frontier-pack`, not `publish-mod` |
 
-For each client record OS, version, checkout revision, missing names and conflicts. Ask for a read-only check: follow the three shared skills to `templates/review.md`, `templates/publication.md` and `templates/handoff.md` respectively; follow the project skills to `docs/versioning.md` and `docs/build.md` in the right checkout. Resolve the physical path of **SKILL.md first**, before applying `..`. Pi may display the link, Codex the real path. Use the source paths printed by `check` if needed. If a sandbox disallows reading another checkout, report it rather than widening access automatically. Do not share private paths or logs.
+For each client record OS, version, checkout revision, missing names and conflicts. Look for all three `task-*` commands in explicit selection, not automatic suggestions. Examples: `/skill:task-vkk` in Pi and `$task-vkk` in Codex. Do not execute them as a discovery test.
+
+Ask for a read-only check: follow the first three shared skills to `templates/review.md`, `templates/publication.md` and `templates/handoff.md` respectively. Follow VKK to wrap-up, PVKK to the continuation template, and collaborative development to the Intercom guide. Check the project skills against `docs/versioning.md` and `docs/build.md` in the right checkout. Resolve the physical path of **SKILL.md first**, before applying `..`. Pi may display the link, Codex the real path. Use the source paths printed by `check` if needed. If a sandbox disallows reading another checkout, report it rather than widening access automatically. Do not share private paths or logs.
 
 ## Update
 

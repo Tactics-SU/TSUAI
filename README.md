@@ -20,7 +20,12 @@ You should see one instruction to revisit and one uncovered path. Can you spot t
 | --- | --- | --- |
 | Code changed under an instruction | [Weekly sync](skills/weekly-sync/SKILL.md) | Reviewed range, evidence and blind spots |
 | You want to share a workflow | [Skill publication](skills/skill-publication/SKILL.md) | Public candidate or explicit hold |
-| Someone else must pick up the task | [Task wrap-up](skills/task-wrap-up/SKILL.md) | Tested handoff and a short context prompt |
+| Close a task or stage | [Task wrap-up](skills/task-wrap-up/SKILL.md) | Verified handoff, no cleanup |
+| Wrap up, clean up, prepare a reset | [VKK](skills/task-vkk/SKILL.md) | Cleanup evidence and a manual restart prompt |
+| Plan the next stage before VKK | [PVKK](skills/task-pvkk/SKILL.md) | Saved plan, resume at step 2 |
+| Work with another developer or agent | [Collaborative development](skills/collaborative-development/SKILL.md) | Ownership, boundaries and integration checks |
+
+The three closeout skills require an explicit request. Keep project-specific decisions in a [project policy](templates/project-policy.md), not another copy of the skill. [Try the synthetic cases](examples/closeout.md).
 
 [Connect this checkout to Pi and Codex](workflows/skills.md) without copying files, or read a SKILL.md directly. Check its assumptions before giving it tools. These instructions grant no permissions.
 
